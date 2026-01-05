@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; background: #1b1b1b; color: #eaeaea; font-family: Inter, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+
+.app { display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
+.header { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: #222; border-bottom: 1px solid #2e2e2e; }
+.toolbar { display: flex; gap: 8px; }
+.btn { background: #2a2a2a; color: #eaeaea; border: 1px solid #3a3a3a; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+.btn:active { transform: translateY(1px); }
+.main { display: grid; grid-template-columns: 1fr 320px; gap: 0; overflow: hidden; }
+.stageWrapper { position: relative; background: #111; }
+.canvasLayer { position: absolute; inset: 0; }
+.sidebar { border-left: 1px solid #2e2e2e; background: #1f1f1f; padding: 8px; overflow: auto; }
+.timeline { height: 140px; border-top: 1px solid #2e2e2e; background: #191919; display: grid; grid-template-rows: auto 1fr; }
+.scrub { width: 100%; }
+.keyframes { position: relative; overflow: auto; }
+.playhead { position: absolute; top: 0; bottom: 0; width: 2px; background: #f25f4c; }
+
+.badge { background: #333; padding: 2px 6px; border-radius: 4px; font-size: 12px; }

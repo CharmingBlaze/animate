@@ -1,0 +1,9 @@
+{
+  "name": "Animate Editor",
+  "short_name": "Animate",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111",
+  "theme_color": "#111",
+  "icons": []
+}
